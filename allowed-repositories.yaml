@@ -23,3 +23,7 @@ repositories:
   - repo: adihack/rayforge-mcp
     mode: pr
     contact: "adriansoltys@gmail.com"
+
+  - repo: mosswild/rayforge-pendant
+    mode: pr
+    contact: "kpfaber@gmail.com"
