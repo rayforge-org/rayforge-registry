@@ -184,6 +184,45 @@ addons:
       api_version: 11
     - version: v1.0.0
       api_version: 9
+  rayforge_pendant:
+    display_name: Rayforge Pendant
+    description: Customizable, mobile-friendly Wi-Fi web pendant for laser macros,
+      jogging, framing, and job control
+    long_description: "Serves a mobile-first local Wi-Fi web pendant (PWA) directly\
+      \ from Rayforge\non port `8765`\u2014open it on your phone, tablet, or any browser\
+      \ on your local\nnetwork with no dedicated hardware or native app install required.\n\
+      \n- **Compact circular jog pad**: segmented XY ring, vertical Z+/Z\u2212 pill\n\
+      \  rocker, and tap-only `0.1 / 1 / 10 / 100 mm` step increments, collapsible\n\
+      \  into a slim `X \xB7 Y \xB7 Z` DRO bar\n- **Unified 4-column tile grid**:\
+      \ single macros, auto-paired ON/OFF toggle\n  macros, and built-in Rayforge\
+      \ actions (Pointer Alignment, Focus Laser,\n  Frame, Pointer Dry Run, Home,\
+      \ Move/Zero Origin, Clear Alarm, Reconnect,\n  Send Job, Send Command G-code,\
+      \ Pause/Resume) with live drag-and-resize\n  edit mode\n- **Live Job Preview,\
+      \ Webcam & Progress**: toggle between a zoomable\n  machine-bed job preview\
+      \ or an auto-detected HTTP/OctoPrint webcam feed,\n  plus a live job progress\
+      \ bar with elapsed time and ETA during runs\n- **Workshop safety**: two-step\
+      \ confirmation dialog on Send Job, instant\n  single-tap STOP JOB bar, and optional\
+      \ PIN/token access control\n\nOpen **Tools \u2192 Web Pendant & QR Code...**\
+      \ to scan the LAN URL from your\nphone, or configure port, webcam URL, and optional\
+      \ PIN under\n**Preferences \u2192 Web Pendant**.\n"
+    api_version: 27
+    depends: []
+    author:
+      name: mosswild
+      email: 31755523+mosswild@users.noreply.github.com
+    license:
+      name: MIT
+    repository: https://github.com/mosswild/rayforge-pendant
+    screenshots:
+    - https://raw.githubusercontent.com/mosswild/rayforge-pendant/v0.2.0/docs/screenshots/pendant_main.png
+    - https://raw.githubusercontent.com/mosswild/rayforge-pendant/v0.2.0/docs/screenshots/pendant_webcam.png
+    - https://raw.githubusercontent.com/mosswild/rayforge-pendant/v0.2.0/docs/screenshots/pendant_edit_mode.png
+    - https://raw.githubusercontent.com/mosswild/rayforge-pendant/v0.2.0/docs/screenshots/rayforge_qr_dialog.png
+    - https://raw.githubusercontent.com/mosswild/rayforge-pendant/v0.2.0/docs/screenshots/rayforge_settings.png
+    latest_stable: v0.2.0
+    versions:
+    - version: v0.2.0
+      api_version: 27
   smart_stock:
     display_name: Smart Stock
     description: Automatically create stock items from camera images using computer
